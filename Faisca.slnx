@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Faisca.Eletrica/Faisca.Eletrica.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Faisca.Eletrica.Tests/Faisca.Eletrica.Tests.csproj" />
+  </Folder>
+</Solution>
